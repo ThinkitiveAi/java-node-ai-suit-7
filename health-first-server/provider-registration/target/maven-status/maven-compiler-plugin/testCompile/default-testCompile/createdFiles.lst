@@ -1,0 +1,6 @@
+com/healthfirst/service/PatientLoginServiceTest.class
+com/healthfirst/service/AvailabilitySlotGeneratorTest.class
+com/healthfirst/controller/PatientControllerIntegrationTest.class
+com/healthfirst/controller/ProviderControllerIntegrationTest.class
+com/healthfirst/service/AvailabilityServiceTest.class
+com/healthfirst/service/PasswordValidatorTest.class
